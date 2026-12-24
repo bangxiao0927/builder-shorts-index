@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-gemma-4",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "6VV5Gvmtrl4"
+    }
+  ],
+  "kind": "news",
+  "field": "ai",
+  "openness": "open",
+  "title": "Gemma 4 开放模型有哪些新能力",
+  "summary": "Google DeepMind 介绍 Gemma 4：推理、原生视觉与音频、工具调用，可在工作站到手机上运行。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/google-deepmind/gemma"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-10",
+  "orientation": "portrait"
+}

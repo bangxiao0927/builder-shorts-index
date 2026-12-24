@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-framework-led-matrix",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "fUWjIPHuZxw"
+    }
+  ],
+  "kind": "intro",
+  "field": "mech",
+  "openness": "open",
+  "title": "在笔记本 LED 点阵上播放 Bad Apple",
+  "summary": "Framework 用自家 LED Matrix 扩展模块播放经典的 Bad Apple 动画。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/FrameworkComputer/inputmodule-rs"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-03",
+  "orientation": "portrait"
+}

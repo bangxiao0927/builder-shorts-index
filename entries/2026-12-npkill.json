@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-npkill",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "qOSH2pYg6m8"
+    }
+  ],
+  "kind": "intro",
+  "field": "tech",
+  "openness": "open",
+  "title": "一条命令清理所有 node_modules",
+  "summary": "Fireship 演示用 npkill 分析并删除硬盘上各处的 node_modules 文件夹，腾出空间。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/voidcosmos/npkill"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-11",
+  "orientation": "portrait"
+}

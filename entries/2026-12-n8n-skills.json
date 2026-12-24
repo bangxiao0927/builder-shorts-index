@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-n8n-skills",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "E-G-CvhDxeU"
+    }
+  ],
+  "kind": "news",
+  "field": "ai",
+  "openness": "open",
+  "title": "n8n 发布给编程 Agent 的 Skills",
+  "summary": "n8n 团队提供一套技能，让编程 Agent 通过 MCP 创建和修改工作流。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/n8n-io/skills"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-08",
+  "orientation": "portrait"
+}

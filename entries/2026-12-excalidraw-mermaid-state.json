@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-excalidraw-mermaid-state",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "MwYCtx43UGQ"
+    }
+  ],
+  "kind": "news",
+  "field": "tech",
+  "openness": "open",
+  "title": "Excalidraw 支持 Mermaid 状态图",
+  "summary": "开源手绘风白板 Excalidraw 演示新功能：Mermaid 状态图。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/excalidraw/excalidraw"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-15",
+  "orientation": "portrait"
+}

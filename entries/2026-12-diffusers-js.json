@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-diffusers-js",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "eLFdS1IlZws"
+    }
+  ],
+  "kind": "intro",
+  "field": "ai",
+  "openness": "open",
+  "title": "Diffusers.js：浏览器里跑扩散模型",
+  "summary": "Hugging Face 发布 Diffusers.js 预览版，用 WebGPU 在浏览器标签页里本地生成图片，无需服务器和 API Key。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/huggingface/diffusers.js"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-24",
+  "orientation": "portrait"
+}

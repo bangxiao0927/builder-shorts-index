@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-framework-control-board",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "TAdQdlLUKbE"
+    }
+  ],
+  "kind": "intro",
+  "field": "mech",
+  "openness": "open",
+  "title": "Framework 键盘里的开源控制板",
+  "summary": "基于 nRF54LM20A，负责供电、蓝牙和 USB-C，运行开源 ZMK 固件，可用来做自己的键盘或适配器。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/FrameworkComputer/Framework-Wireless-Touchpad-Keyboard"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-06",
+  "orientation": "portrait"
+}

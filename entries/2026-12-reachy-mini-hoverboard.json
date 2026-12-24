@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-reachy-mini-hoverboard",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "83meCO2bj9I"
+    }
+  ],
+  "kind": "intro",
+  "field": "mech",
+  "openness": "open",
+  "title": "给 Reachy Mini 装上平衡车底盘",
+  "summary": "Pollen Robotics 展示两轮移动底座，内置电池和电路，让桌面机器人 Reachy Mini 能自己移动。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/pollen-robotics/reachy_mini"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-24",
+  "orientation": "portrait"
+}

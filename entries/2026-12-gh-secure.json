@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-gh-secure",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "J3Z6bO3LvUw"
+    }
+  ],
+  "kind": "intro",
+  "field": "tech",
+  "openness": "open",
+  "title": "两分钟给仓库做好安全加固",
+  "summary": "GitHub Security Lab 的 gh-secure 扩展，一条命令帮你打开基础安全设置，避免把密钥泄露到公开代码里。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/GitHubSecurityLab/gh-secure"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-20",
+  "orientation": "portrait"
+}

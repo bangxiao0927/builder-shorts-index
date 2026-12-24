@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-openprinttag",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "UlpZsarGJLA"
+    }
+  ],
+  "kind": "news",
+  "field": "mech",
+  "openness": "open",
+  "title": "打印机能读耗材卷了：OpenPrintTag",
+  "summary": "Prusa CORE One 系列打印机现在可以通过 NFC 读卡器读取耗材卷上的 OpenPrintTag 标签。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/OpenPrintTag/openprinttag-specification"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-09",
+  "orientation": "portrait"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-amazing-hand",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "ZlmS46EXidU"
+    }
+  ],
+  "kind": "intro",
+  "field": "mech",
+  "openness": "open",
+  "title": "Amazing Hand：可 3D 打印的灵巧手",
+  "summary": "四指八自由度，每指两个舵机，硬质骨架加 TPU 外壳，可完全 3D 打印，重约 400 克，成本低于 200 欧元。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/pollen-robotics/AmazingHand"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-21",
+  "orientation": "portrait"
+}

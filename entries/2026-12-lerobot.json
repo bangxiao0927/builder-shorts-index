@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-lerobot",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "qubMfqCy-zM"
+    }
+  ],
+  "kind": "intro",
+  "field": "mech",
+  "openness": "open",
+  "title": "用 LeRobot 轻松造自己的机器人",
+  "summary": "Hugging Face 介绍开源机器人项目 LeRobot：动手做一台属于自己的机器人。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/huggingface/lerobot"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-16",
+  "orientation": "portrait"
+}

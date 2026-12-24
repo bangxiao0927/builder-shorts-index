@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-opencat-esp32",
+  "videos": [
+    {
+      "provider": "bilibili",
+      "id": "BV1ECt26qEMX"
+    }
+  ],
+  "kind": "intro",
+  "field": "mech",
+  "openness": "open",
+  "title": "基于 ESP32 手搓机器狗",
+  "summary": "不用从零开始：借助开源四足机器人方案 OpenCat，用 ESP32 做一只机器狗。",
+  "language": "zh",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-14",
+  "orientation": "portrait"
+}

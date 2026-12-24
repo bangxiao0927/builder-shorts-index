@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-iopenpod",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "yX24p47vVrY"
+    }
+  ],
+  "kind": "intro",
+  "field": "tech",
+  "openness": "open",
+  "title": "iOpenPod：给经典 iPod 同步音乐",
+  "summary": "开源的 iTunes 替代品，支持 Windows、macOS 和 Linux，给经典 iPod 管理和同步音乐与视频。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/TheRealSavi/iOpenPod"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-18",
+  "orientation": "portrait"
+}

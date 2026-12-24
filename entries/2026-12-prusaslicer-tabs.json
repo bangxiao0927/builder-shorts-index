@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-prusaslicer-tabs",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "Hm1ulhmcxjE"
+    }
+  ],
+  "kind": "news",
+  "field": "mech",
+  "openness": "open",
+  "title": "PrusaSlicer 3.0：项目用标签页打开",
+  "summary": "PrusaSlicer 3.0.0 可以同时打开多个项目，每个保留各自的打印机和参数设置，在一个窗口里切换。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/prusa3d/PrusaSlicer"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-19",
+  "orientation": "portrait"
+}

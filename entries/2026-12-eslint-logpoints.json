@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-eslint-logpoints",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "o0v41bhlpi0"
+    }
+  ],
+  "kind": "explainer",
+  "field": "tech",
+  "openness": "open",
+  "title": "为什么不在生产环境用 console.log",
+  "summary": "Fireship 分享改法：用 ESLint 给出警告，调试时改用 VS Code 的日志断点。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/eslint/eslint"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-04",
+  "orientation": "portrait"
+}

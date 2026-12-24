@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-deep-agents",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "DGYpCXVe1TI"
+    }
+  ],
+  "kind": "explainer",
+  "field": "ai",
+  "openness": "open",
+  "title": "Deep Agents 是什么？长任务 Agent 框架",
+  "summary": "LangChain 讲解开源、不绑定模型的 Agent 框架：上下文管理、工具、记忆、子智能体、沙箱和人工介入。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/langchain-ai/deepagents"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-22",
+  "orientation": "portrait"
+}

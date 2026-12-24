@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-segment-anything",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "WrxnpxKarxU"
+    }
+  ],
+  "kind": "news",
+  "field": "ai",
+  "openness": "open",
+  "title": "认识 SAM：Meta 的图像分割模型",
+  "summary": "Fireship 介绍 Segment Anything：根据用户提示，快速勾勒出图像中的物体。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/facebookresearch/segment-anything"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-06",
+  "orientation": "portrait"
+}

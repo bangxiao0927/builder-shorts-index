@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-pi-durable",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "3-sSbJKb-fQ"
+    }
+  ],
+  "kind": "intro",
+  "field": "ai",
+  "openness": "open",
+  "title": "Pi Durable：崩溃后能接着干的 Agent",
+  "summary": "TypeScript 库，为每个任务和工具调用做检查点（SQLite/JSONL），进程重启后从中断处继续。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/earendil-works/pi"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-12",
+  "orientation": "portrait"
+}

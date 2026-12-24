@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-tailscale-peer-relays",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "8h1NoKOi5Gw"
+    }
+  ],
+  "kind": "news",
+  "field": "tech",
+  "openness": "open",
+  "title": "Tailscale 发布 Peer Relays",
+  "summary": "Tailscale 官方短片，宣布组网工具的新功能 Peer Relays（节点中继）上线。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/tailscale/tailscale"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-13",
+  "orientation": "portrait"
+}

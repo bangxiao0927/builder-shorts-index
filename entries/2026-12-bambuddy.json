@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-bambuddy",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "wJSPzBlVybM"
+    }
+  ],
+  "kind": "intro",
+  "field": "mech",
+  "openness": "open",
+  "title": "Bambuddy：脱离厂商云的 3D 打印管理",
+  "summary": "自托管方案，在本地替代 Bambu 云的功能，配合 Tailscale 远程访问打印机，无需开放端口。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/maziggy/bambuddy"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-11",
+  "orientation": "portrait"
+}

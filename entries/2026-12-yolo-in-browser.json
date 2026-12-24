@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-yolo-in-browser",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "ggX6maYZxLc"
+    }
+  ],
+  "kind": "explainer",
+  "field": "ai",
+  "openness": "open",
+  "title": "在浏览器里直接运行 YOLO 目标检测",
+  "summary": "把 YOLO26 导出为 LiteRT 格式，用 HTML 和 JavaScript 对摄像头和视频做实时检测，不需要 Python 后端。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/ultralytics/ultralytics"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-15",
+  "orientation": "portrait"
+}

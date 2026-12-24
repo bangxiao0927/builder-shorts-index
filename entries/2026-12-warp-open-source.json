@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-warp-open-source",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "InyMmSLcJsI"
+    }
+  ],
+  "kind": "news",
+  "field": "tech",
+  "openness": "open",
+  "title": "Warp 终端宣布开源",
+  "summary": "Warp 官方宣布项目开源，欢迎社区参与贡献，并公开了路线图。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/warpdotdev/warp"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-23",
+  "orientation": "portrait"
+}

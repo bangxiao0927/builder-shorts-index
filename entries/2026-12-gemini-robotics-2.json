@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-gemini-robotics-2",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "OEmEfobzodE"
+    }
+  ],
+  "kind": "news",
+  "field": "ai",
+  "openness": "closed",
+  "title": "Google DeepMind 展示 Gemini Robotics 2",
+  "summary": "官方短片介绍面向机器人的模型 Gemini Robotics 2。",
+  "language": "en",
+  "project": {
+    "type": "homepage",
+    "url": "https://deepmind.google/models/gemini-robotics/"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-02",
+  "orientation": "portrait"
+}

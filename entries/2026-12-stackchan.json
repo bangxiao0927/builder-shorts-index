@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-stackchan",
+  "videos": [
+    {
+      "provider": "youtube",
+      "id": "jy77S0i5xS8"
+    }
+  ],
+  "kind": "news",
+  "field": "mech",
+  "openness": "open",
+  "title": "桌面机器人 StackChan 开始发货",
+  "summary": "M5Stack 宣布首批 StackChan 开始向众筹支持者发货。",
+  "language": "en",
+  "project": {
+    "type": "repo",
+    "url": "https://github.com/m5stack/StackChan"
+  },
+  "relation": "third_party",
+  "submitter": "decidespeak",
+  "added_at": "2026-12-05",
+  "orientation": "portrait"
+}
